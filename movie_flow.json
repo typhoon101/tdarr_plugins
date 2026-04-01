@@ -1,0 +1,964 @@
+{
+  "_id": "FlVDU8vIr",
+  "name": "A1000 Movie",
+  "description": "A1000 Movie",
+  "tags": "",
+  "flowPlugins": [
+    {
+      "name": "Check Audio Codec if DTS",
+      "sourceRepo": "Community",
+      "pluginName": "checkAudioCodec",
+      "version": "1.0.0",
+      "inputsDB": {
+        "codec": "dts",
+        "checkBitrate": "false"
+      },
+      "fpEnabled": true,
+      "id": "3_2gRot3b",
+      "position": {
+        "x": -288,
+        "y": 684
+      }
+    },
+    {
+      "name": "Check Audio Codec if DTS",
+      "sourceRepo": "Community",
+      "pluginName": "checkAudioCodec",
+      "version": "1.0.0",
+      "inputsDB": {
+        "codec": "dts",
+        "checkBitrate": "false"
+      },
+      "fpEnabled": true,
+      "id": "kqkcvTb6F",
+      "position": {
+        "x": 168,
+        "y": 264
+      }
+    },
+    {
+      "name": "Check Audio Codec if DTS",
+      "sourceRepo": "Community",
+      "pluginName": "checkAudioCodec",
+      "version": "1.0.0",
+      "inputsDB": {
+        "codec": "dts",
+        "checkBitrate": "false"
+      },
+      "fpEnabled": true,
+      "id": "5Iw3Fmc4l",
+      "position": {
+        "x": 12,
+        "y": 732
+      }
+    },
+    {
+      "name": "Run Plex Scan on File",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "inputsDB": {
+        "pluginSourceId": "Community:Tdarr_Plugin_goof1_URL_Plex_Refresh",
+        "Url_Protocol": "https",
+        "Plex_Url": "xxx",
+        "Plex_Port": "32400",
+        "Plex_Token": "xxx",
+        "Tdarr_Path": "xxx",
+        "Library_Key": "2",
+        "Plex_Path": "xxx"
+      },
+      "fpEnabled": true,
+      "id": "_mvjeOS5G",
+      "position": {
+        "x": -288,
+        "y": 960
+      }
+    },
+    {
+      "name": "Run Plex Scan on File",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "inputsDB": {
+        "pluginSourceId": "Community:Tdarr_Plugin_goof1_URL_Plex_Refresh",
+        "Url_Protocol": "https",
+        "Plex_Url": "xxx",
+        "Plex_Port": "32400",
+        "Plex_Token": "xxx",
+        "Tdarr_Path": "xxx",
+        "Library_Key": "2",
+        "Plex_Path": "xxx"
+      },
+      "fpEnabled": true,
+      "id": "CW7aYbJwK",
+      "position": {
+        "x": 480,
+        "y": 660
+      }
+    },
+    {
+      "name": "Delete Working File (something went wrong)",
+      "sourceRepo": "Community",
+      "pluginName": "deleteFile",
+      "version": "1.0.0",
+      "inputsDB": {
+        "deleteWorkingFileIfOriginal": "false"
+      },
+      "fpEnabled": true,
+      "id": "0JsV6t4fS",
+      "position": {
+        "x": 900,
+        "y": -36
+      }
+    },
+    {
+      "name": "Set Working File",
+      "sourceRepo": "Community",
+      "pluginName": "setWorkingFile",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "id": "7d2lXZyg0",
+      "position": {
+        "x": 300,
+        "y": 444
+      }
+    },
+    {
+      "name": "Add ac3 5.1 audio stream",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "inputsDB": {
+        "pluginSourceId": "Community:Tdarr_Plugin_00td_action_add_audio_stream_codec",
+        "audioCodec": "ac3",
+        "channels": "6"
+      },
+      "fpEnabled": true,
+      "id": "WGrDpi9i-",
+      "position": {
+        "x": -12,
+        "y": 816
+      }
+    },
+    {
+      "name": "Add ac3 5.1 audio stream",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "inputsDB": {
+        "pluginSourceId": "Community:Tdarr_Plugin_00td_action_add_audio_stream_codec",
+        "audioCodec": "ac3",
+        "channels": "6"
+      },
+      "fpEnabled": true,
+      "id": "5TV_LIHy5",
+      "position": {
+        "x": -504,
+        "y": 720
+      }
+    },
+    {
+      "name": "Check Audio Codec if truehd",
+      "sourceRepo": "Community",
+      "pluginName": "checkAudioCodec",
+      "version": "1.0.0",
+      "inputsDB": {
+        "codec": "truehd",
+        "checkBitrate": "false"
+      },
+      "fpEnabled": true,
+      "id": "P_gRas_en",
+      "position": {
+        "x": 24,
+        "y": 624
+      }
+    },
+    {
+      "name": "Delete Working File (already optimised)",
+      "sourceRepo": "Community",
+      "pluginName": "deleteFile",
+      "version": "1.0.0",
+      "inputsDB": {
+        "deleteWorkingFileIfOriginal": "false"
+      },
+      "fpEnabled": true,
+      "id": "WFfg3jPj9",
+      "position": {
+        "x": 276,
+        "y": 348
+      }
+    },
+    {
+      "name": "Add ac3 5.1 audio stream (already hevc)",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "inputsDB": {
+        "pluginSourceId": "Community:Tdarr_Plugin_00td_action_add_audio_stream_codec",
+        "audioCodec": "ac3",
+        "channels": "6"
+      },
+      "fpEnabled": true,
+      "id": "gAHEZlnoE",
+      "position": {
+        "x": 228,
+        "y": 744
+      }
+    },
+    {
+      "name": "Check Audio Codec if truehd",
+      "sourceRepo": "Community",
+      "pluginName": "checkAudioCodec",
+      "version": "1.0.0",
+      "inputsDB": {
+        "codec": "truehd",
+        "checkBitrate": "false"
+      },
+      "fpEnabled": true,
+      "id": "7xOpfQBAj",
+      "position": {
+        "x": 168,
+        "y": 180
+      }
+    },
+    {
+      "name": "Custom Arguments (not mp4)",
+      "sourceRepo": "Community",
+      "pluginName": "ffmpegCommandCustomArguments",
+      "version": "1.0.0",
+      "inputsDB": {
+        "inputArguments": "",
+        "outputArguments": "-c copy -dn -f matroska"
+      },
+      "fpEnabled": true,
+      "id": "2Qre5dtI8",
+      "position": {
+        "x": 672,
+        "y": 300
+      }
+    },
+    {
+      "name": "Check if mp4",
+      "sourceRepo": "Community",
+      "pluginName": "checkFileExtension",
+      "version": "1.0.0",
+      "inputsDB": {
+        "extensions": "mp4"
+      },
+      "fpEnabled": true,
+      "id": "Nck5nVVq-",
+      "position": {
+        "x": 576,
+        "y": 228
+      }
+    },
+    {
+      "name": "Run Master Media Cleaner (after remux)",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "inputsDB": {
+        "pluginSourceId": "Local:Tdarr_Plugin_Master_Media_Cleaner"
+      },
+      "fpEnabled": true,
+      "id": "XsXcz7GyN",
+      "position": {
+        "x": 276,
+        "y": 12
+      }
+    },
+    {
+      "name": "Run Migz Image Removal",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "inputsDB": {
+        "pluginSourceId": "Community:Tdarr_Plugin_MC93_MigzImageRemoval"
+      },
+      "fpEnabled": true,
+      "id": "BibEa7jIv",
+      "position": {
+        "x": -264,
+        "y": 180
+      }
+    },
+    {
+      "name": "Input File",
+      "sourceRepo": "Community",
+      "pluginName": "inputFile",
+      "version": "1.0.0",
+      "inputsDB": {
+        "fileAccessChecks": "true",
+        "pauseNodeIfAccessChecksFail": "true"
+      },
+      "fpEnabled": true,
+      "id": "LYW8SYNJh",
+      "position": {
+        "x": 216,
+        "y": -372
+      }
+    },
+    {
+      "name": "Check if mkv",
+      "sourceRepo": "Community",
+      "pluginName": "checkFileExtension",
+      "version": "1.0.0",
+      "inputsDB": {
+        "extensions": "mkv"
+      },
+      "fpEnabled": true,
+      "id": "j7iPInzmL",
+      "position": {
+        "x": 216,
+        "y": -180
+      }
+    },
+    {
+      "name": "Check if already hevc",
+      "sourceRepo": "Community",
+      "pluginName": "checkVideoCodec",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "id": "ZYPkc-UP4",
+      "position": {
+        "x": 0,
+        "y": 84
+      }
+    },
+    {
+      "name": "Begin Command",
+      "sourceRepo": "Community",
+      "pluginName": "ffmpegCommandStart",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "id": "mh32-ahDy",
+      "position": {
+        "x": 492,
+        "y": 144
+      }
+    },
+    {
+      "name": "Custom Arguments (mp4)",
+      "sourceRepo": "Community",
+      "pluginName": "ffmpegCommandCustomArguments",
+      "version": "1.0.0",
+      "inputsDB": {
+        "inputArguments": "",
+        "outputArguments": "-c copy -c:s srt -dn -f matroska"
+      },
+      "fpEnabled": true,
+      "id": "mRS1OmTh-",
+      "position": {
+        "x": 480,
+        "y": 300
+      }
+    },
+    {
+      "name": "Execute Remux",
+      "sourceRepo": "Community",
+      "pluginName": "ffmpegCommandExecute",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "id": "8v2LoIWTD",
+      "position": {
+        "x": 480,
+        "y": 480
+      }
+    },
+    {
+      "name": "Set Container to mkv",
+      "sourceRepo": "Community",
+      "pluginName": "ffmpegCommandSetContainer",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "id": "64F0Fbabd",
+      "position": {
+        "x": 480,
+        "y": 408
+      }
+    },
+    {
+      "name": "Run Migz Image Removal",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "inputsDB": {
+        "pluginSourceId": "Community:Tdarr_Plugin_MC93_MigzImageRemoval"
+      },
+      "fpEnabled": true,
+      "id": "ooYQZ22yT",
+      "position": {
+        "x": 492,
+        "y": 72
+      }
+    },
+    {
+      "name": "Run Master Media Cleaner Strict",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "inputsDB": {
+        "pluginSourceId": "Local:Tdarr_Plugin_Master_Media_Cleaner_Strict"
+      },
+      "fpEnabled": true,
+      "id": "RqKR8Q4yF",
+      "position": {
+        "x": 96,
+        "y": -108
+      }
+    },
+    {
+      "name": "Reset Flow Error",
+      "sourceRepo": "Community",
+      "pluginName": "resetFlowError",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "id": "KU49e3DZ8",
+      "position": {
+        "x": 612,
+        "y": -36
+      }
+    },
+    {
+      "name": "A1000 HEVC Transcode",
+      "sourceRepo": "Community",
+      "pluginName": "runClassicTranscodePlugin",
+      "version": "2.0.0",
+      "inputsDB": {
+        "pluginSourceId": "Local:Tdarr_Plugin_Master_A1000_Hybrid",
+        "enable_10bit": "true",
+        "enable_autocrop": "true",
+        "cutoff_1080p": "6000",
+        "cutoff_720p": "3000",
+        "cutoff_sd": "2000",
+        "cq_4k": "25",
+        "cq_720p": "20",
+        "cq_sd": "18",
+        "enable_spatial_aq": "true",
+        "enable_temporal_aq": "true",
+        "cq_1080p": "22",
+        "cutoff_4k": "12000"
+      },
+      "fpEnabled": true,
+      "id": "P0lrcTVUY",
+      "position": {
+        "x": -576,
+        "y": 276
+      }
+    },
+    {
+      "name": "Compare File Size",
+      "sourceRepo": "Community",
+      "pluginName": "compareFileSize",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "id": "4bEE_0Teq",
+      "position": {
+        "x": -264,
+        "y": 396
+      }
+    },
+    {
+      "name": "Delete Working File (if the same size or smaller than original)",
+      "sourceRepo": "Community",
+      "pluginName": "deleteFile",
+      "version": "1.0.0",
+      "inputsDB": {
+        "deleteWorkingFileIfOriginal": "false"
+      },
+      "fpEnabled": true,
+      "id": "l25Jq3-pJ",
+      "position": {
+        "x": 24,
+        "y": 480
+      }
+    },
+    {
+      "name": "Replace Original File After Remux",
+      "sourceRepo": "Community",
+      "pluginName": "replaceOriginalFile",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "id": "fLK_oBive",
+      "position": {
+        "x": 480,
+        "y": 552
+      }
+    },
+    {
+      "name": "Check Audio Codec if truehd",
+      "sourceRepo": "Community",
+      "pluginName": "checkAudioCodec",
+      "version": "1.0.0",
+      "inputsDB": {
+        "codec": "truehd",
+        "checkBitrate": "false"
+      },
+      "fpEnabled": true,
+      "id": "U6ZqVFjxw",
+      "position": {
+        "x": -264,
+        "y": 588
+      }
+    },
+    {
+      "name": "Replace Original File",
+      "sourceRepo": "Community",
+      "pluginName": "replaceOriginalFile",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "id": "rwPa8r5H_",
+      "position": {
+        "x": -300,
+        "y": 888
+      }
+    },
+    {
+      "name": "Set Working File",
+      "sourceRepo": "Community",
+      "pluginName": "setWorkingFile",
+      "version": "1.0.0",
+      "fpEnabled": true,
+      "id": "0FubO2NQB",
+      "position": {
+        "x": 24,
+        "y": 564
+      }
+    },
+    {
+      "name": "Set has_remuxed to false",
+      "sourceRepo": "Community",
+      "pluginName": "setFlowVariable",
+      "version": "1.0.0",
+      "inputsDB": {
+        "variable": "has_remuxed",
+        "value": "false"
+      },
+      "fpEnabled": true,
+      "id": "8fzfcewM9",
+      "position": {
+        "x": 216,
+        "y": -276
+      }
+    },
+    {
+      "name": "Set has_remuxed to true",
+      "sourceRepo": "Community",
+      "pluginName": "setFlowVariable",
+      "version": "1.0.0",
+      "inputsDB": {
+        "variable": "has_remuxed",
+        "value": "true"
+      },
+      "fpEnabled": true,
+      "id": "Fh7yjeJBv",
+      "position": {
+        "x": 696,
+        "y": -120
+      }
+    },
+    {
+      "name": "Check has_remuxed value",
+      "sourceRepo": "Community",
+      "pluginName": "checkFlowVariable",
+      "version": "1.0.0",
+      "inputsDB": {
+        "variable": "has_remuxed",
+        "value": "true"
+      },
+      "fpEnabled": true,
+      "id": "vViZ1yttU",
+      "position": {
+        "x": 648,
+        "y": -204
+      }
+    }
+  ],
+  "flowEdges": [
+    {
+      "source": "64F0Fbabd",
+      "sourceHandle": "1",
+      "target": "8v2LoIWTD",
+      "targetHandle": null,
+      "id": "a-ODpFrJr"
+    },
+    {
+      "source": "j7iPInzmL",
+      "sourceHandle": "2",
+      "target": "ooYQZ22yT",
+      "targetHandle": null,
+      "id": "WK5fSX8rh"
+    },
+    {
+      "source": "RqKR8Q4yF",
+      "sourceHandle": "1",
+      "target": "ZYPkc-UP4",
+      "targetHandle": null,
+      "id": "d84PwM4ps"
+    },
+    {
+      "source": "ZYPkc-UP4",
+      "sourceHandle": "2",
+      "target": "BibEa7jIv",
+      "targetHandle": null,
+      "id": "UB56IjvVa"
+    },
+    {
+      "source": "j7iPInzmL",
+      "sourceHandle": "1",
+      "target": "RqKR8Q4yF",
+      "targetHandle": null,
+      "id": "gq3oiTEt8"
+    },
+    {
+      "source": "RqKR8Q4yF",
+      "sourceHandle": "2",
+      "target": "ZYPkc-UP4",
+      "targetHandle": null,
+      "id": "VUcFFRQqY"
+    },
+    {
+      "source": "RqKR8Q4yF",
+      "sourceHandle": "err1",
+      "target": "KU49e3DZ8",
+      "targetHandle": null,
+      "id": "KJa9adHxF"
+    },
+    {
+      "source": "KU49e3DZ8",
+      "sourceHandle": "1",
+      "target": "ooYQZ22yT",
+      "targetHandle": null,
+      "id": "pspH9TeX0"
+    },
+    {
+      "source": "XsXcz7GyN",
+      "sourceHandle": "1",
+      "target": "ZYPkc-UP4",
+      "targetHandle": null,
+      "id": "GmT1TKrsW"
+    },
+    {
+      "source": "XsXcz7GyN",
+      "sourceHandle": "2",
+      "target": "ZYPkc-UP4",
+      "targetHandle": null,
+      "id": "LcZ0KukyR"
+    },
+    {
+      "source": "BibEa7jIv",
+      "sourceHandle": "1",
+      "target": "P0lrcTVUY",
+      "targetHandle": null,
+      "id": "8iPw0cwvZ"
+    },
+    {
+      "source": "BibEa7jIv",
+      "sourceHandle": "2",
+      "target": "P0lrcTVUY",
+      "targetHandle": null,
+      "id": "Gr4RRKj7c"
+    },
+    {
+      "source": "P0lrcTVUY",
+      "sourceHandle": "1",
+      "target": "4bEE_0Teq",
+      "targetHandle": null,
+      "id": "oYiUNiV3b"
+    },
+    {
+      "source": "P0lrcTVUY",
+      "sourceHandle": "2",
+      "target": "4bEE_0Teq",
+      "targetHandle": null,
+      "id": "VRBBO8yYT"
+    },
+    {
+      "source": "4bEE_0Teq",
+      "sourceHandle": "2",
+      "target": "l25Jq3-pJ",
+      "targetHandle": null,
+      "id": "cLJPedE1H"
+    },
+    {
+      "source": "4bEE_0Teq",
+      "sourceHandle": "3",
+      "target": "l25Jq3-pJ",
+      "targetHandle": null,
+      "id": "POYrhRvyK"
+    },
+    {
+      "source": "8v2LoIWTD",
+      "sourceHandle": "1",
+      "target": "fLK_oBive",
+      "targetHandle": null,
+      "id": "5_hNN3zwg"
+    },
+    {
+      "source": "ooYQZ22yT",
+      "sourceHandle": "1",
+      "target": "mh32-ahDy",
+      "targetHandle": null,
+      "id": "7nxQO85qV"
+    },
+    {
+      "source": "ooYQZ22yT",
+      "sourceHandle": "2",
+      "target": "mh32-ahDy",
+      "targetHandle": null,
+      "id": "BPCONSOiB"
+    },
+    {
+      "source": "mh32-ahDy",
+      "sourceHandle": "1",
+      "target": "Nck5nVVq-",
+      "targetHandle": null,
+      "id": "gYgHRDjRu"
+    },
+    {
+      "source": "Nck5nVVq-",
+      "sourceHandle": "1",
+      "target": "mRS1OmTh-",
+      "targetHandle": null,
+      "id": "E38wNMATV"
+    },
+    {
+      "source": "Nck5nVVq-",
+      "sourceHandle": "2",
+      "target": "2Qre5dtI8",
+      "targetHandle": null,
+      "id": "RM6ggh42S"
+    },
+    {
+      "source": "2Qre5dtI8",
+      "sourceHandle": "1",
+      "target": "64F0Fbabd",
+      "targetHandle": null,
+      "id": "TKG6NpPql"
+    },
+    {
+      "source": "mRS1OmTh-",
+      "sourceHandle": "1",
+      "target": "64F0Fbabd",
+      "targetHandle": null,
+      "id": "1VwQUaayA"
+    },
+    {
+      "source": "l25Jq3-pJ",
+      "sourceHandle": "1",
+      "target": "0FubO2NQB",
+      "targetHandle": null,
+      "id": "_LU_avDMH"
+    },
+    {
+      "source": "ZYPkc-UP4",
+      "sourceHandle": "1",
+      "target": "7xOpfQBAj",
+      "targetHandle": null,
+      "id": "VwUnGSAQM"
+    },
+    {
+      "source": "gAHEZlnoE",
+      "sourceHandle": "1",
+      "target": "rwPa8r5H_",
+      "targetHandle": null,
+      "id": "vadS5ROiC"
+    },
+    {
+      "source": "4bEE_0Teq",
+      "sourceHandle": "1",
+      "target": "U6ZqVFjxw",
+      "targetHandle": null,
+      "id": "DHi7iKeTb"
+    },
+    {
+      "source": "0FubO2NQB",
+      "sourceHandle": "1",
+      "target": "P_gRas_en",
+      "targetHandle": null,
+      "id": "jWfijFY6L"
+    },
+    {
+      "source": "5TV_LIHy5",
+      "sourceHandle": "1",
+      "target": "rwPa8r5H_",
+      "targetHandle": null,
+      "id": "pLCVxpjgU"
+    },
+    {
+      "source": "WGrDpi9i-",
+      "sourceHandle": "1",
+      "target": "rwPa8r5H_",
+      "targetHandle": null,
+      "id": "KKB9Oi0rg"
+    },
+    {
+      "source": "WFfg3jPj9",
+      "sourceHandle": "1",
+      "target": "7d2lXZyg0",
+      "targetHandle": null,
+      "id": "5Rco8x3cQ"
+    },
+    {
+      "source": "LYW8SYNJh",
+      "sourceHandle": "1",
+      "target": "8fzfcewM9",
+      "targetHandle": null,
+      "id": "jHUXp0BnP"
+    },
+    {
+      "source": "8fzfcewM9",
+      "sourceHandle": "1",
+      "target": "j7iPInzmL",
+      "targetHandle": null,
+      "id": "T03vvGKEJ"
+    },
+    {
+      "source": "P0lrcTVUY",
+      "sourceHandle": "err1",
+      "target": "vViZ1yttU",
+      "targetHandle": null,
+      "id": "PhO1HtQxx"
+    },
+    {
+      "source": "Fh7yjeJBv",
+      "sourceHandle": "1",
+      "target": "KU49e3DZ8",
+      "targetHandle": null,
+      "id": "PsM9DPCrw"
+    },
+    {
+      "source": "vViZ1yttU",
+      "sourceHandle": "2",
+      "target": "Fh7yjeJBv",
+      "targetHandle": null,
+      "id": "oWbYwCNGO"
+    },
+    {
+      "source": "vViZ1yttU",
+      "sourceHandle": "1",
+      "target": "0JsV6t4fS",
+      "targetHandle": null,
+      "id": "NPmc4Icob"
+    },
+    {
+      "source": "0JsV6t4fS",
+      "sourceHandle": "1",
+      "target": "7d2lXZyg0",
+      "targetHandle": null,
+      "id": "0gpHROteZ"
+    },
+    {
+      "source": "CW7aYbJwK",
+      "sourceHandle": "1",
+      "target": "XsXcz7GyN",
+      "targetHandle": null,
+      "id": "545kcxDjN"
+    },
+    {
+      "source": "CW7aYbJwK",
+      "sourceHandle": "2",
+      "target": "XsXcz7GyN",
+      "targetHandle": null,
+      "id": "lcr3NdYfS"
+    },
+    {
+      "source": "fLK_oBive",
+      "sourceHandle": "1",
+      "target": "CW7aYbJwK",
+      "targetHandle": null,
+      "id": "CNmUAf5VE"
+    },
+    {
+      "source": "rwPa8r5H_",
+      "sourceHandle": "1",
+      "target": "_mvjeOS5G",
+      "targetHandle": null,
+      "id": "DKakaDxxn"
+    },
+    {
+      "source": "P_gRas_en",
+      "sourceHandle": "2",
+      "target": "5Iw3Fmc4l",
+      "targetHandle": null,
+      "id": "phfBNPHsl"
+    },
+    {
+      "source": "5Iw3Fmc4l",
+      "sourceHandle": "2",
+      "target": "WFfg3jPj9",
+      "targetHandle": null,
+      "id": "9_b7CEoxr"
+    },
+    {
+      "source": "5Iw3Fmc4l",
+      "sourceHandle": "1",
+      "target": "WGrDpi9i-",
+      "targetHandle": null,
+      "id": "lwyElQ7KE"
+    },
+    {
+      "source": "kqkcvTb6F",
+      "sourceHandle": "2",
+      "target": "WFfg3jPj9",
+      "targetHandle": null,
+      "id": "SfS11x1sy"
+    },
+    {
+      "source": "kqkcvTb6F",
+      "sourceHandle": "1",
+      "target": "gAHEZlnoE",
+      "targetHandle": null,
+      "id": "h892-jezd"
+    },
+    {
+      "source": "7xOpfQBAj",
+      "sourceHandle": "2",
+      "target": "kqkcvTb6F",
+      "targetHandle": null,
+      "id": "TAmYi6r69"
+    },
+    {
+      "source": "3_2gRot3b",
+      "sourceHandle": "2",
+      "target": "rwPa8r5H_",
+      "targetHandle": null,
+      "id": "DgbJvtoys"
+    },
+    {
+      "source": "3_2gRot3b",
+      "sourceHandle": "1",
+      "target": "5TV_LIHy5",
+      "targetHandle": null,
+      "id": "C15191p51"
+    },
+    {
+      "source": "U6ZqVFjxw",
+      "sourceHandle": "2",
+      "target": "3_2gRot3b",
+      "targetHandle": null,
+      "id": "bAW7Zz7G2"
+    },
+    {
+      "source": "7xOpfQBAj",
+      "sourceHandle": "1",
+      "target": "gAHEZlnoE",
+      "targetHandle": null,
+      "id": "beNheB_Qn"
+    },
+    {
+      "source": "P_gRas_en",
+      "sourceHandle": "1",
+      "target": "WGrDpi9i-",
+      "targetHandle": null,
+      "id": "1eh6IUOoY"
+    },
+    {
+      "source": "U6ZqVFjxw",
+      "sourceHandle": "1",
+      "target": "5TV_LIHy5",
+      "targetHandle": null,
+      "id": "EmQ5WFuHT"
+    }
+  ]
+}
